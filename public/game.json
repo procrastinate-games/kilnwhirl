@@ -1,29 +1,26 @@
 {
   "schemaVersion": 1,
-  "slug": "game-template",
-  "status": "draft",
-  "title": "Your game title",
-  "shortDescription": "A short invitation to play.",
-  "description": "Describe the player, goal, and main challenge in two or three sentences.",
-  "primaryCategory": "Casual",
-  "categories": [
-    "Casual"
-  ],
+  "slug": "kilnwhirl",
+  "status": "published",
+  "title": "Kilnwhirl",
+  "shortDescription": "One brush, two rings and 90 seconds to fill your kiln.",
+  "description": "Steer a brush between two rings on a spinning ceramic plate. Catch the jade diamonds and dodge the cracks as the wheel picks up speed. Glaze a full turn without a slip to fire the plate and boost your multiplier.",
+  "primaryCategory": "Arcade",
+  "categories": ["Arcade", "Casual"],
   "dimension": "2D",
   "controls": [
-    "Describe keyboard controls.",
-    "Describe touch controls."
+    "Tap, click or press Space to start, switch rings or play again.",
+    "Keep the brush on the jade ring as each diamond passes the tip. Watch for red cracks on the opposite ring.",
+    "Press P or Escape to pause or resume. Press M to toggle sound."
   ],
   "languages": "English, Russian",
-  "saveNote": "Describe what is saved locally.",
-  "coverAlt": "Describe the game cover.",
+  "saveNote": "Your best score, language and sound settings stay in this browser when local storage is available.",
+  "coverAlt": "A wooden brush poised over two rings of jade glaze and red cracks on a hand-painted ceramic plate.",
   "accent": "lime",
   "startQuery": "",
   "featured": false,
   "showSource": false,
-  "supportedDevices": [
-    "desktop",
-    "mobile"
-  ],
-  "useCustomDomain": true
+  "supportedDevices": ["desktop", "mobile"],
+  "useCustomDomain": true,
+  "lastModified": "2026-12-25"
 }

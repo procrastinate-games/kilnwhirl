@@ -1,0 +1,22 @@
+{
+  "name": "kilnwhirl",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test --test-concurrency=1 \"tests/**/*.spec.js\"",
+    "verify": "node scripts/verify-runtime.mjs",
+    "iterate": "node scripts/iterate-client.js --url http://localhost:3000/?qa --actions-file scripts/example-actions.json --iterations 3",
+    "standalone": "node scripts/standalone.mjs"
+  },
+  "dependencies": {
+    "@fontsource/alegreya": "^6.0.0",
+    "@fontsource/nunito-sans": "^6.0.0",
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
